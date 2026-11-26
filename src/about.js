@@ -1,4 +1,4 @@
-import icon from "./resources/do-not-call-icon.png";
+import icon from "./resources/do-not-call-icon@3x.webp";
 export function aboutContent(){
     const content = document.querySelector("#content");
     const aboutUs = document.createElement("div");

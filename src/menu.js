@@ -1,9 +1,9 @@
-import burger from "./resources/burger.jpg";
-import chickenBiryani from "./resources/chickenbiryani.jpg"
-import dosa from "./resources/dosa.jpg"
-import pizza from "./resources/pizza.jpg"
-import samosa from "./resources/samosa.jpg"
-import shawarma from "./resources/shawarma.jpg"
+import burger from "./resources/burger.webp";
+import chickenBiryani from "./resources/chickenbiryani.webp"
+import dosa from "./resources/dosa@3x.webp"
+import pizza from "./resources/pizza.webp"
+import samosa from "./resources/samosa.webp"
+import shawarma from "./resources/shawarma.webp"
 export function menuContent(){
     const content = document.querySelector("#content")
     const menu = document.createElement("div");

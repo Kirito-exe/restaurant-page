@@ -1,4 +1,4 @@
-import pizza from "./resources/pizza.jpg";
+import pizza from "./resources/pizza.webp";
 
 export function homeContent(){
     const content = document.querySelector("#content");
